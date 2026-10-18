@@ -1,6 +1,6 @@
 cask "loaf" do
-  version "1.0.7,33"
-  sha256 "45ba1a26208df856c4382850c89aa219d3e10a29e6d5612834b44b16aaaacce7"
+  version "1.0.7,34"
+  sha256 "79b5a5a4565b76116a449a84c6164dbeda65f270162780ba218afc9e1c407c71"
 
   url "https://downloads.tryloaf.app/loaf/loaf-#{version.csv.first}-#{version.csv.second}.dmg"
   name "loaf"
